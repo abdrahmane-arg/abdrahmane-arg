@@ -1,1 +1,1 @@
-[![42 badge](https://flexinette.com/b/sHk1pFn8OIlWNI)](https://flexinette.com)
+[![42 badge](https://flexinette.com/b/WTVal8fBsAWXE8)](https://flexinette.com)
