@@ -1,59 +1,61 @@
 
-<h1 align="center">Abderrahmane Gouchag</h1>
+<div align="center">
 
-<p align="center">
-  1337 Student · Developer in Progress
-</p>
+<a href="https://flexinette.com">
+  <img width="100%" src="https://flexinette.com/b/sHk1pFn8OIlWNI" alt="42 badge"/>
+</a>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F97316&height=2" width="100%">
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3500&pause=1500&color=E58B45&center=true&vCenter=true&width=600&lines=Think.+Create.+Explore.;Every+day+is+a+new+chapter.;Finding+beauty+in+simplicity." alt="Typing SVG"/>
 
-<p align="center">
-  <i>Build with logic. Live with curiosity.</i>
-</p>
+</div>
 
-<p align="center">
-  <a href="https://flexinette.com">
-    <img src="https://flexinette.com/b/sHk1pFn8OIlWNI" width="100%" alt="42 badge">
-  </a>
-</p>
+## 01 — Who am I?
 
-## 01 / About me
+🇲🇦 Moroccan student pursuing my programming journey
+at **1337, within Mohammed VI Polytechnic University (UM6P)**.
 
-I'm a student at **1337 — 42 Network**, exploring
-programming, artificial intelligence and application
-development.
+Passionate about technology, creative thinking
+and understanding how things work.
 
-I enjoy understanding how things work and turning
-ideas into meaningful software.
+## 02 — What I work with
 
-- Currently learning and improving my programming skills.
-- Interested in AI and application development.
-- Always curious about what comes next.
+<div align="center">
 
-## 02 / My toolbox
+<img src="https://skillicons.dev/icons?i=c,python,git,github&theme=dark"/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C-181818?style=for-the-badge&logo=c&logoColor=F97316">
-  <img src="https://img.shields.io/badge/Python-181818?style=for-the-badge&logo=python&logoColor=F97316">
-  <img src="https://img.shields.io/badge/Git-181818?style=for-the-badge&logo=git&logoColor=F97316">
-  <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=F97316">
-</p>
+</div>
 
-## 03 / Beyond the screen
+## 03 — What drives me
 
-- 🎮 Story-driven games and unforgettable worlds.
-- 🌲 Nature, quiet places and beautiful landscapes.
-- ☕ Peace, simplicity and meaningful moments.
+- Artificial intelligence and its possibilities.
+- Building meaningful and useful applications.
+- Exploring new technologies and challenging myself.
 
-Not everything in life needs to be optimized.
-Some things are simply meant to be enjoyed.
+## 04 — Beyond the terminal
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=F97316&height=2" width="100%">
-</p>
+<div align="center">
 
-<p align="center">
-  <i>A curious mind. A quiet soul. An unfinished story.</i>
-</p>
+<img src="https://img.shields.io/badge/Story_Games-181818?style=for-the-badge&logo=steam&logoColor=E58B45"/>
+<img src="https://img.shields.io/badge/Nature-181818?style=for-the-badge&logoColor=E58B45"/>
+<img src="https://img.shields.io/badge/Peace-181818?style=for-the-badge&logoColor=E58B45"/>
+
+<br><br>
+
+*Some stories are played, some are written,*  
+*and some are lived.*
+
+</div>
+
+## 05 — My journey
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdrahmane-arg&bg_color=111111&color=E58B45&line=E58B45&point=FFFFFF&area=true&hide_border=true"/>
+
+<br>
+
+**A curious mind. A quiet soul. An unfinished story.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:9A481F,100:E58B45&height=100&section=footer"/>
+
+</div>
